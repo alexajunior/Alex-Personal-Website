@@ -40,10 +40,6 @@ function LogoList({ hidden = false }: { hidden?: boolean }) {
           <Icon icon={adobeLogo} height={19} aria-hidden="true" />
         </li>
         <li className="flex shrink-0 items-center gap-2 opacity-80 grayscale hover:opacity-100 hover:grayscale-0">
-          <img src="https://www.google.com/s2/favicons?domain=lvlup.vc&sz=128" alt="" width={22} height={22} className="h-[22px] w-[22px] rounded-[5px]" onError={(e) => { e.currentTarget.hidden = true }} />
-          <span className="text-[14px] font-semibold uppercase tracking-[0.06em] text-[#141414] dark:text-foreground">LvlUp Ventures</span>
-        </li>
-        <li className="flex shrink-0 items-center gap-2 opacity-80 grayscale hover:opacity-100 hover:grayscale-0">
           <img src={assetPath("mercury-attachments/boston-square-ventures.jpg")} alt="" width={22} height={22} className="h-[22px] w-[22px] rounded-[5px]" onError={(e) => { e.currentTarget.hidden = true }} />
           <span className="text-[15px] font-semibold tracking-[-0.01em] text-[#141414] dark:text-foreground">Boston Square Ventures</span>
         </li>
@@ -63,4 +59,5 @@ function LogoList({ hidden = false }: { hidden?: boolean }) {
       </ul>
   )
 }
+
 
