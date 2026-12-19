@@ -4,7 +4,7 @@ import tableauLogo from "@iconify-icons/logos/tableau"
 import notionLogo from "@iconify-icons/logos/notion"
 import githubLogo from "@iconify-icons/logos/github"
 import githubIcon from "@iconify-icons/logos/github-icon"
-import { assetPath } from "../lib/assetPath"
+import { assetPath } from "./assetPath"
 
 export function Clients() {
   return (
@@ -63,3 +63,4 @@ function LogoList({ hidden = false }: { hidden?: boolean }) {
       </ul>
   )
 }
+

@@ -1,5 +1,5 @@
 {
-  "extends": "../../packages/config/tsconfig.react.json",
+  
   "compilerOptions": {
     "baseUrl": ".",
     "types": ["react", "react-dom", "node"],

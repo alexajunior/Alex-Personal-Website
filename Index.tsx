@@ -1,21 +1,21 @@
 import { MotionConfig } from "framer-motion"
-import { Header } from "../components/Header"
-import { Hero } from "../components/Hero"
-import { Clients } from "../components/Clients"
-import { Work } from "../components/Work"
-import { Lab } from "../components/Lab"
-import { Experience } from "../components/Experience"
-import { Events } from "../components/Events"
-import { Conferences } from "../components/Conferences"
-import { Writing } from "../components/Writing"
-import { Contact } from "../components/Contact"
-import { Reveal } from "../components/Reveal"
-import { About } from "../components/About"
-import { Assistant } from "../components/Assistant"
-import { SideRail } from "../components/SideRail"
-import { Toast } from "../components/Toast"
-import { WeatherEffects } from "../components/WeatherEffects"
-import { Sea } from "../components/Sea"
+import { Header } from "./Header"
+import { Hero } from "./Hero"
+import { Clients } from "./Clients"
+import { Work } from "./Work"
+import { Lab } from "./Lab"
+import { Experience } from "./Experience"
+import { Events } from "./Events"
+import { Conferences } from "./Conferences"
+import { Writing } from "./Writing"
+import { Contact } from "./Contact"
+import { Reveal } from "./Reveal"
+import { About } from "./About"
+import { Assistant } from "./Assistant"
+import { SideRail } from "./SideRail"
+import { Toast } from "./Toast"
+import { WeatherEffects } from "./WeatherEffects"
+import { Sea } from "./Sea"
 
 export default function Index() {
   return (
@@ -57,3 +57,4 @@ export default function Index() {
     </MotionConfig>
   )
 }
+

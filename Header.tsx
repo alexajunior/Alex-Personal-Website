@@ -7,7 +7,7 @@ import xIcon from "@iconify-icons/logos/x"
 import { motion, useScroll, useSpring } from "framer-motion"
 import { GameIsland } from "./GameIsland"
 import { ThemeToggle } from "./ThemeToggle"
-import { useLocalTime } from "../lib/useLocalTime"
+import { useLocalTime } from "./useLocalTime"
 
 function LetterBlock({ letter, delay }: { letter: string; delay: number }) {
   return (
@@ -174,3 +174,4 @@ export function Header() {
     </>
   )
 }
+

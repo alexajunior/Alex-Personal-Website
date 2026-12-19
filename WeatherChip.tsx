@@ -1,7 +1,7 @@
 import { useState } from "react"
 import { AnimatePresence, motion } from "framer-motion"
 import { Sun, Moon, CloudSun, CloudMoon, Cloud, CloudFog, CloudDrizzle, CloudRain, CloudSnow, CloudLightning, RotateCw } from "lucide-react"
-import { useWeather, setWeatherOverride, refreshWeather, type WeatherKind } from "../lib/useWeather"
+import { useWeather, setWeatherOverride, refreshWeather, type WeatherKind } from "./useWeather"
 
 const ORDER: WeatherKind[] = ["clear", "partly", "cloudy", "fog", "drizzle", "rain", "snow", "storm"]
 
@@ -104,3 +104,4 @@ export function WeatherChip() {
     </div>
   )
 }
+

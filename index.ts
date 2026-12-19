@@ -1,9 +1,9 @@
 // Utility
-export { cn } from "./lib/utils"
+export { cn } from "./utils"
 
 // Layout & Display
-export { Badge, badgeVariants } from "./components/badge"
-export { Button, buttonVariants } from "./components/button"
+export { Badge, badgeVariants } from "./badge"
+export { Button, buttonVariants } from "./button"
 export {
   Card,
   CardContent,
@@ -11,23 +11,23 @@ export {
   CardFooter,
   CardHeader,
   CardTitle,
-} from "./components/card"
-export { Separator } from "./components/separator"
-export { Skeleton } from "./components/skeleton"
-export { Avatar, AvatarFallback, AvatarImage } from "./components/avatar"
-export { Progress } from "./components/progress"
-export { Alert, AlertDescription, AlertTitle } from "./components/alert"
+} from "./card"
+export { Separator } from "./separator"
+export { Skeleton } from "./skeleton"
+export { Avatar, AvatarFallback, AvatarImage } from "./avatar"
+export { Progress } from "./progress"
+export { Alert, AlertDescription, AlertTitle } from "./alert"
 
 // Form
-export { Checkbox } from "./components/checkbox"
-export { Input } from "./components/input"
-export { Label } from "./components/label"
-export { Select, SelectContent, SelectGroup, SelectItem, SelectLabel, SelectSeparator, SelectTrigger, SelectValue } from "./components/select"
-export { Switch } from "./components/switch"
-export { Textarea } from "./components/textarea"
+export { Checkbox } from "./checkbox"
+export { Input } from "./input"
+export { Label } from "./label"
+export { Select, SelectContent, SelectGroup, SelectItem, SelectLabel, SelectSeparator, SelectTrigger, SelectValue } from "./select"
+export { Switch } from "./switch"
+export { Textarea } from "./textarea"
 
 // Navigation & Overlay
-export { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "./components/accordion"
+export { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "./accordion"
 export {
   Dialog,
   DialogClose,
@@ -39,7 +39,7 @@ export {
   DialogPortal,
   DialogTitle,
   DialogTrigger,
-} from "./components/dialog"
+} from "./dialog"
 export {
   DropdownMenu,
   DropdownMenuCheckboxItem,
@@ -56,10 +56,11 @@ export {
   DropdownMenuSubContent,
   DropdownMenuSubTrigger,
   DropdownMenuTrigger,
-} from "./components/dropdown-menu"
-export { ScrollArea, ScrollBar } from "./components/scroll-area"
-export { Tabs, TabsContent, TabsList, TabsTrigger } from "./components/tabs"
-export { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "./components/tooltip"
+} from "./dropdown-menu"
+export { ScrollArea, ScrollBar } from "./scroll-area"
+export { Tabs, TabsContent, TabsList, TabsTrigger } from "./tabs"
+export { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "./tooltip"
 
 // Notifications
-export { Toaster } from "./components/sonner"
+export { Toaster } from "./sonner"
+

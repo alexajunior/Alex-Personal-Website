@@ -2,7 +2,7 @@ import { useRef, useState } from "react"
 import { AnimatePresence, motion } from "framer-motion"
 import { Folder, Lightbulb, Plus, CalendarCheck, Mic, Ear } from "lucide-react"
 import Avatar from "@winkfold/avatars"
-import { assetPath } from "../lib/assetPath"
+import { assetPath } from "./assetPath"
 import { Reveal } from "./Reveal"
 import { DeskAdder } from "./DeskAdder"
 
@@ -201,3 +201,4 @@ export function About() {
     </section>
   )
 }
+

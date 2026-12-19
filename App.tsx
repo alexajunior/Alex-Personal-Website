@@ -1,7 +1,7 @@
 import { ThemeProvider } from "next-themes"
-import { BrowserRouter, Route, Routes } from "./lib/router"
-import Index from "./pages/Index"
-import NotFound from "./pages/NotFound"
+import { BrowserRouter, Route, Routes } from "./router"
+import Index from "./Index.tsx"
+import NotFound from "./NotFound"
 
 export default function App() {
   return (
@@ -16,3 +16,4 @@ export default function App() {
     </ThemeProvider>
   )
 }
+

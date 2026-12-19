@@ -4,7 +4,7 @@ import { Icon } from "@iconify/react"
 import githubIcon from "@iconify-icons/logos/github-icon"
 import linkedinIcon from "@iconify-icons/logos/linkedin-icon"
 import xIcon from "@iconify-icons/logos/x"
-import { useLocalTime } from "../lib/useLocalTime"
+import { useLocalTime } from "./useLocalTime"
 import { BookCall } from "./BookCall"
 import { showToast } from "./Toast"
 import Avatar from "@winkfold/avatars"
@@ -98,3 +98,4 @@ export function Contact() {
     </section>
   )
 }
+

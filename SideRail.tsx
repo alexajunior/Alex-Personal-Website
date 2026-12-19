@@ -3,8 +3,8 @@ import { Icon } from "@iconify/react"
 import githubIcon from "@iconify-icons/logos/github-icon"
 import linkedinIcon from "@iconify-icons/logos/linkedin-icon"
 import xIcon from "@iconify-icons/logos/x"
-import { useActiveSection } from "../lib/useActiveSection"
-import { useLocalTime } from "../lib/useLocalTime"
+import { useActiveSection } from "./useActiveSection"
+import { useLocalTime } from "./useLocalTime"
 
 export function SideRail() {
   const [active, setActive] = useActiveSection()
@@ -65,3 +65,4 @@ export function SideRail() {
     </aside>
   )
 }
+

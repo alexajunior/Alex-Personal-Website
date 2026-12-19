@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react"
 import { AnimatePresence, motion } from "framer-motion"
 import { X, ArrowUp, ArrowUpRight, CalendarDays, Copy, Check, RotateCcw } from "lucide-react"
 import Avatar from "@winkfold/avatars"
-import { EMAIL, getReply, type Action } from "../lib/assistantBrain"
+import { EMAIL, getReply, type Action } from "./assistantBrain"
 import { showToast } from "./Toast"
 
 type Msg = { id: number; from: "bot" | "user"; text: string; actions?: Action[]; suggestions?: string[]; done?: boolean }
@@ -221,3 +221,4 @@ export function Assistant() {
     </>
   )
 }
+

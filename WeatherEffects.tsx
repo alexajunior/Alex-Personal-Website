@@ -1,6 +1,6 @@
 import { useMemo } from "react"
 import { useTheme } from "next-themes"
-import { useWeather, type WeatherKind } from "../lib/useWeather"
+import { useWeather, type WeatherKind } from "./useWeather"
 
 function Cloud({ className, dark }: { className: string; dark: boolean }) {
   return (
@@ -104,3 +104,4 @@ export function WeatherEffects() {
     </div>
   )
 }
+

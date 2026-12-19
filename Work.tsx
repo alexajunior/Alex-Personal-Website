@@ -1,7 +1,7 @@
 import { useRef, useState } from "react"
 import { AnimatePresence, motion } from "framer-motion"
 import { ArrowUpRight, ArrowLeft, ArrowRight, Leaf, Wind, Stethoscope, Plus } from "lucide-react"
-import { assetPath } from "../lib/assetPath"
+import { assetPath } from "./assetPath"
 
 const rail = {
   hidden: {},
@@ -114,3 +114,4 @@ export function Work() {
     </section>
   )
 }
+
